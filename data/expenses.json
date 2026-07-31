@@ -1,0 +1,23 @@
+[
+  {
+    "id": "e75bcb40-99e7-469c-bcaa-7c8b34c129ab",
+    "title": "Netflix",
+    "amount": 499,
+    "category": "Entertainment",
+    "date": "2026-07-30"
+  },
+  {
+    "id": "cf57d55d-8286-4609-ab69-287303d59332",
+    "title": "Uber",
+    "amount": 250,
+    "category": "Transport",
+    "date": "2026-07-29"
+  },
+  {
+    "id": "64dc9d7b-7f3d-49ae-b6f1-2280e12ae3bd",
+    "title": "Lunch",
+    "amount": 300,
+    "category": "Food",
+    "date": "2026-07-28"
+  }
+]
